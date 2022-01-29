@@ -34,6 +34,45 @@
 
 ## Directory
 
+### frontend
+```
+├── index.html
+├── src
+│    ├── component
+│    ├── modal
+│    ├── pages
+│    ├── App.tsx
+│    └── main.tsx
+└── img
+```
+
+### backend
+```
+├── app.ts
+├── bin
+│    └── www.ts
+├── models
+│    ├── db.ts
+│    ├── query.ts
+│    └── user.ts
+├── controllers
+│    ├── middleware
+│    │    ├── auth.ts
+│    │    └── passport.ts
+│    └── routers
+│         ├── route.ts
+│         └── user.ts
+├── views
+│    ├── index.html
+│    ├── assets
+│    └── img
+├── api
+│    ├── openapi.yaml
+│    ├── path.yaml
+│    └── swagger.yaml
+└── .env
+```
+
 ## Git Convention
 
 ## Technical Stack
