@@ -9,7 +9,7 @@
 <br/>
 <br/>
 
-## List
+## 📇 List
 
 #### -  프로젝트 구성원 [까비들](#ccabi)
 #### -  프로젝트 구조에 대한 설명 [프로젝트 구조도](#directory)
@@ -23,7 +23,7 @@
 
 ***
 
-## CCABI
+## 👨‍👩‍👧‍👧 CCABI
 
 | ```hyoon``` 윤현지 | ```hyospark``` 박효성 | ```skim``` 김수빈 | ```spark``` 박성현 |
 | :-: | :-: | :-: | :-: |
@@ -32,7 +32,7 @@
 | 함께해서 너무x100 즐거웠고 <div></div> 멋진 개발자가 되고싶어졌다..✨  | 함께해서 너무x100 즐거웠고 <div></div> 멋진 개발자가 되고싶어졌다..✨ | 함께해서 너무x100 즐거웠고 <div></div> 멋진 개발자가 되고싶어졌다..✨  | 함께해서 너무x100 즐거웠고 <div></div> 멋진 개발자가 되고싶어졌다..✨ |
 <br/>
 
-## Directory
+## 📁 Directory
 
 ### frontend
 ```
@@ -73,8 +73,22 @@
 └── .env
 ```
 
-## Git Convention
+## 🐈 Git Convention
 
 ## Technical Stack
 
-## note
+<div align=center> 
+  <img src="https://img.shields.io/badge/typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+  <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=white"> 
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white"> 
+  <img src="https://img.shields.io/badge/tsnode-3178C6?style=for-the-badge&logo=ts-node&logoColor=white"> 
+  <br/>
+  <img src="https://img.shields.io/badge/bootstrap-7952B3?style=for-the-badge&logo=Bootstrap&logoColor=white"> 
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=MariaDB&logoColor=white"> 
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=Amazon AWS&logoColor=white"> 
+</div>
+
+## 🗒️ NOTE
+
+### 42cabi를 만들어 가면서 본인이 맡은 기능과 어려웠던 부분, 극복해나가는 과정에 대해 알려주세요!
+[회고록](https://www.notion.so/hyunja/247ee4f6b0414c2ab9c01e09e2541675)
